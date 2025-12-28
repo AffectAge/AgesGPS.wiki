@@ -1,8 +1,8 @@
-# Добро пожаловать в [Название вашей вики] Wiki
+# Добро пожаловать в Ages Wiki
 
-Эта вики посвящена Europa Universalis IV (или вашему проекту/моду). Здесь собраны гайды для новичков, описание механик, стратегии и многое другое.
+Эта вики посвящена геополитическому текстовому симулятору Ages. Здесь собраны гайды для новичков, описание механик, стратегии и многое другое.
 
-## Getting started
+## Начало
 
 | | | | |
 |---|---|---|---|
@@ -10,7 +10,7 @@
 | ![Game rules](https://eu4.paradoxwikis.com/images/thumb/4/4d/Game_rules_icon.png/48px-Game_rules_icon.png) | [Game rules](Game-rules) | ![Map modes](https://eu4.paradoxwikis.com/images/thumb/4/4e/Map_modes_icon.png/48px-Map_modes_icon.png) | [Map modes](Map-modes) |
 | ![Console commands](https://eu4.paradoxwikis.com/images/thumb/5/5a/Console_commands_icon.png/48px-Console_commands_icon.png) | [Console commands](Console-commands) | | |
 
-## Realm
+## Государство
 
 | | | | |
 |---|---|---|---|
@@ -19,7 +19,7 @@
 | ![Parliament](https://eu4.paradoxwikis.com/images/thumb/0/0f/Parliament_icon.png/48px-Parliament_icon.png) | [Parliament](Parliament) | ![Characters](https://eu4.paradoxwikis.com/images/thumb/4/4c/Characters_icon.png/48px-Characters_icon.png) | [Characters](Characters) |
 | ![Estate](https://eu4.paradoxwikis.com/images/thumb/6/6b/Estate_icon.png/48px-Estate_icon.png) | [Estate](Estate) | ![Missions](https://eu4.paradoxwikis.com/images/thumb/3/3d/Missions_icon.png/48px-Missions_icon.png) | [Missions](Missions) |
 
-## Economy & research
+## Экономика
 
 | | | | |
 |---|---|---|---|
@@ -28,7 +28,7 @@
 | ![R.G.O.](https://eu4.paradoxwikis.com/images/thumb/7/7f/RGO_icon.png/48px-RGO_icon.png) | [R.G.O.](R-G-O) | ![Advances](https://eu4.paradoxwikis.com/images/thumb/9/9a/Advances_icon.png/48px-Advances_icon.png) | [Advances](Advances) |
 | ![Market](https://eu4.paradoxwikis.com/images/thumb/2/2c/Market_icon.png/48px-Market_icon.png) | [Market](Market) | Свободное место| Свободная страница|
 
-## Diplomacy & warfare
+## Дипломатия
 
 | | | | |
 |---|---|---|---|
