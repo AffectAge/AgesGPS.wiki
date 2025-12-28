@@ -1,43 +1,37 @@
 # Добро пожаловать в [Название вашей вики] Wiki
 
-Эта вики посвящена [краткое описание, например: игре Europa Universalis IV, модам, гайдам и т.д.]. Здесь вы найдёте руководства для новичков, описание механик и полезные ссылки.
+Эта вики посвящена Europa Universalis IV (или вашему проекту/моду). Здесь собраны гайды для новичков, описание механик, стратегии и многое другое.
 
 ## Getting started
 
 | | | | |
 |---|---|---|---|
-| ![Beginner's guide](https://www.flaticon.com/free-icon/profit_4149717?related_id=4149717&origin=pack) | [Beginner's guide](Beginner-s-guide) | ![User interface](https://example.com/icons/user-interface.png) | [User interface](User-interface) |
-| ![Game rules](https://example.com/icons/game-rules.png) | [Game rules](Game-rules) | ![Map modes](https://example.com/icons/map-modes.png) | [Map modes](Map-modes) |
-| ![Console commands](https://example.com/icons/console.png) | [Console commands](Console-commands) | | |
+| ![Beginner's guide](https://eu4.paradoxwikis.com/images/thumb/9/9f/Beginner%27s_guide_icon.png/48px-Beginner%27s_guide_icon.png) | [Beginner's guide](Beginner-s-guide) | ![User interface](https://eu4.paradoxwikis.com/images/thumb/4/4b/User_interface_icon.png/48px-User_interface_icon.png) | [User interface](User-interface) |
+| ![Game rules](https://eu4.paradoxwikis.com/images/thumb/4/4d/Game_rules_icon.png/48px-Game_rules_icon.png) | [Game rules](Game-rules) | ![Map modes](https://eu4.paradoxwikis.com/images/thumb/4/4e/Map_modes_icon.png/48px-Map_modes_icon.png) | [Map modes](Map-modes) |
+| ![Console commands](https://eu4.paradoxwikis.com/images/thumb/5/5a/Console_commands_icon.png/48px-Console_commands_icon.png) | [Console commands](Console-commands) | | |
 
 ## Realm
 
 | | | | |
 |---|---|---|---|
-| ![Country](https://example.com/icons/country.png) | [Country](Country) | ![Reforms](https://example.com/icons/reforms.png) | [Reforms](Reforms) |
-| ![Government](https://example.com/icons/government.png) | [Government](Government) | ![Laws](https://example.com/icons/laws.png) | [Laws](Laws) |
-| ![Parliament](https://example.com/icons/parliament.png) | [Parliament](Parliament) | ![Characters](https://example.com/icons/characters.png) | [Characters](Characters) |
-| ![Estate](https://example.com/icons/estate.png) | [Estate](Estate) | ![Missions](https://www.flaticon.com/free-icon/profit_4149717?related_id=4149717&origin=pack) | [Missions](Missions) |
+| ![Country](https://eu4.paradoxwikis.com/images/thumb/3/3f/Country_icon.png/48px-Country_icon.png) | [Country](Country) | ![Reforms](https://eu4.paradoxwikis.com/images/thumb/8/8f/Reforms_icon.png/48px-Reforms_icon.png) | [Reforms](Reforms) |
+| ![Government](https://eu4.paradoxwikis.com/images/thumb/9/9d/Government_icon.png/48px-Government_icon.png) | [Government](Government) | ![Laws](https://eu4.paradoxwikis.com/images/thumb/1/1e/Laws_icon.png/48px-Laws_icon.png) | [Laws](Laws) |
+| ![Parliament](https://eu4.paradoxwikis.com/images/thumb/0/0f/Parliament_icon.png/48px-Parliament_icon.png) | [Parliament](Parliament) | ![Characters](https://eu4.paradoxwikis.com/images/thumb/4/4c/Characters_icon.png/48px-Characters_icon.png) | [Characters](Characters) |
+| ![Estate](https://eu4.paradoxwikis.com/images/thumb/6/6b/Estate_icon.png/48px-Estate_icon.png) | [Estate](Estate) | ![Missions](https://eu4.paradoxwikis.com/images/thumb/3/3d/Missions_icon.png/48px-Missions_icon.png) | [Missions](Missions) |
 
 ## Economy & research
 
 | | | | |
 |---|---|---|---|
-| ![Economy](https://example.com/icons/economy.png) | [Economy](Economy) | ![Buildings](https://example.com/icons/buildings.png) | [Buildings](Buildings) |
-| ![Goods](https://example.com/icons/goods.png) | [Goods](Goods) | ![Population](https://example.com/icons/population.png) | [Population](Population) |
-| ![R.G.O.](https://example.com/icons/rgo.png) | [R.G.O.](R-G-O) | ![Advances](https://example.com/icons/advances.png) | [Advances](Advances) |
-| ![Market](https://example.com/icons/market.png) | [Market](Market) | | |
+| ![Economy](https://eu4.paradoxwikis.com/images/thumb/0/0d/Economy_icon.png/48px-Economy_icon.png) | [Economy](Economy) | ![Buildings](https://eu4.paradoxwikis.com/images/thumb/3/3b/Buildings_icon.png/48px-Buildings_icon.png) | [Buildings](Buildings) |
+| ![Goods](https://eu4.paradoxwikis.com/images/thumb/1/1f/Goods_icon.png/48px-Goods_icon.png) | [Goods](Goods) | ![Population](https://eu4.paradoxwikis.com/images/thumb/5/5e/Population_icon.png/48px-Population_icon.png) | [Population](Population) |
+| ![R.G.O.](https://eu4.paradoxwikis.com/images/thumb/7/7f/RGO_icon.png/48px-RGO_icon.png) | [R.G.O.](R-G-O) | ![Advances](https://eu4.paradoxwikis.com/images/thumb/9/9a/Advances_icon.png/48px-Advances_icon.png) | [Advances](Advances) |
+| ![Market](https://eu4.paradoxwikis.com/images/thumb/2/2c/Market_icon.png/48px-Market_icon.png) | [Market](Market) | | |
 
 ## Diplomacy & warfare
 
 | | | | |
 |---|---|---|---|
-| ![Diplomacy](https://example.com/icons/diplomacy.png) | [Diplomacy](Diplomacy) | ![Warfare](https://example.com/icons/warfare.png) | [Warfare](Warfare) |
-| ![Subjects](https://example.com/icons/subjects.png) | [Subjects](Subjects) | ![Combat](https://example.com/icons/combat.png) | [Combat](Combat) |
-| ![International](https://example.com/icons/international.png) | [International](International) | ![Military](https://example.com/icons/military.png) | [Military](Military) |
-
-*Замените `https://example.com/icons/...png` на реальные ссылки на иконки (загрузите их в wiki или используйте внешние хостинги, например, imgur или прямые ссылки из eu4.paradoxwikis.com/images/...).* 
-
-*Создайте страницы с соответствующими названиями (например, Beginner-s-guide.md), чтобы ссылки работали.*
-
-Эта структура использует таблицы для расположения в две колонки (иконка + ссылка). На мобильных устройствах она адаптируется. Если нужно добавить больше разделов или изменить текст — легко редактировать!
+| ![Diplomacy](https://eu4.paradoxwikis.com/images/thumb/5/5d/Diplomacy_icon.png/48px-Diplomacy_icon.png) | [Diplomacy](Diplomacy) | ![Warfare](https://eu4.paradoxwikis.com/images/thumb/8/8c/Warfare_icon.png/48px-Warfare_icon.png) | [Warfare](Warfare) |
+| ![Subjects](https://eu4.paradoxwikis.com/images/thumb/3/3e/Subjects_icon.png/48px-Subjects_icon.png) | [Subjects](Subjects) | ![Combat](https://eu4.paradoxwikis.com/images/thumb/4/4a/Combat_icon.png/48px-Combat_icon.png) | [Combat](Combat) |
+| ![International](https://eu4.paradoxwikis.com/images/thumb/9/9b/International_icon.png/48px-International_icon.png) | [International](International) | ![Military](https://eu4.paradoxwikis.com/images/thumb/6/6d/Military_icon.png/48px-Military_icon.png) | [Military](Military) |
