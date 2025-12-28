@@ -17,7 +17,7 @@
 | ![Country](https://example.com/icons/country.png) | [Country](Country) | ![Reforms](https://example.com/icons/reforms.png) | [Reforms](Reforms) |
 | ![Government](https://example.com/icons/government.png) | [Government](Government) | ![Laws](https://example.com/icons/laws.png) | [Laws](Laws) |
 | ![Parliament](https://example.com/icons/parliament.png) | [Parliament](Parliament) | ![Characters](https://example.com/icons/characters.png) | [Characters](Characters) |
-| ![Estate](https://example.com/icons/estate.png) | [Estate](Estate) | ![Missions](https://example.com/icons/missions.png) | [Missions](Missions) |
+| ![Estate](https://example.com/icons/estate.png) | [Estate](Estate) | ![Missions](https://www.flaticon.com/free-icon/profit_4149717?related_id=4149717&origin=pack) | [Missions](Missions) |
 
 ## Economy & research
 
