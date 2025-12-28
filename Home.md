@@ -6,7 +6,7 @@
 
 | | | | |
 |---|---|---|---|
-| ![Beginner's guide](https://example.com/icons/beginners-guide.png) | [Beginner's guide](Beginner-s-guide) | ![User interface](https://example.com/icons/user-interface.png) | [User interface](User-interface) |
+| ![Beginner's guide](https://www.flaticon.com/free-icon/profit_4149717?related_id=4149717&origin=pack) | [Beginner's guide](Beginner-s-guide) | ![User interface](https://example.com/icons/user-interface.png) | [User interface](User-interface) |
 | ![Game rules](https://example.com/icons/game-rules.png) | [Game rules](Game-rules) | ![Map modes](https://example.com/icons/map-modes.png) | [Map modes](Map-modes) |
 | ![Console commands](https://example.com/icons/console.png) | [Console commands](Console-commands) | | |
 
