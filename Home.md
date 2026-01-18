@@ -25,7 +25,7 @@
 |---|---|---|---|
 | ![Критерии зданий](https://github.com/AffectAge/AgesGPS/blob/main/list.png) | [Критерии зданий](Критерии_зданий) | ![Buildings](https://eu4.paradoxwikis.com/images/thumb/3/3b/Buildings_icon.png/48px-Buildings_icon.png) | [Buildings](Buildings) |
 | ![Goods](https://eu4.paradoxwikis.com/images/thumb/1/1f/Goods_icon.png/48px-Goods_icon.png) | [Goods](Goods) | ![Population](https://eu4.paradoxwikis.com/images/thumb/5/5e/Population_icon.png/48px-Population_icon.png) | [Population](Population) |
-| ![Потребности населения](https://eu4.paradoxwikis.com/images/thumb/7/7f/RGO_icon.png/48px-RGO_icon.png) | [R.G.O.](R-G-O) | ![Advances](https://eu4.paradoxwikis.com/images/thumb/9/9a/Advances_icon.png/48px-Advances_icon.png) | [Advances](Advances) |
+| ![Потребности населения](https://eu4.paradoxwikis.com/images/thumb/7/7f/RGO_icon.png/48px-RGO_icon.png) | [R.G.O.](Потребности населения) | ![Advances](https://eu4.paradoxwikis.com/images/thumb/9/9a/Advances_icon.png/48px-Advances_icon.png) | [Advances](Advances) |
 | ![Market](https://eu4.paradoxwikis.com/images/thumb/2/2c/Market_icon.png/48px-Market_icon.png) | [Market](Market) | Свободное место| Свободная страница|
 
 ## Дипломатия
